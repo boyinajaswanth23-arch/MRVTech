@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Profile"/>
+    <item
+        android:id="@+id/nav_uattendance"
+        android:title="upload Attendance"/>
+
+    <item
+        android:id="@+id/nav_umarks"
+        android:title="upload Marks"/>
+
+    <item
+        android:id="@+id/nav_unotes"
+        android:title="upload Notes"/>
+
+    <item
+        android:id="@+id/nav_uupdates"
+        android:title=" upload Updates"/>
+
+    <item
+        android:id="@+id/nav_ulogout"
+        android:title="Logout"/>
+
+</menu>

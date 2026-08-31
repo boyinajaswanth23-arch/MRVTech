@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:card_view="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:fitsSystemWindows="true">
+
+    <!-- 🔝 TOOLBAR (BACK BUTTON WILL COME HERE) -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/dark_purple"
+        android:titleTextColor="@android:color/white"/>
+
+<!-- 🔽 Semester Spinner -->
+<Spinner
+    android:id="@+id/spinnerSemester"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"/>
+
+<!-- 📊 Overall Attendance Card (NOW BELOW SPINNER) -->
+<androidx.cardview.widget.CardView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="10dp"
+    android:layout_marginBottom="8dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp">
+
+    <TextView
+        android:id="@+id/textOverall"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Overall Attendance: --%"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="16dp"/>
+</androidx.cardview.widget.CardView>
+
+<!-- 📋 Subject List -->
+<androidx.recyclerview.widget.RecyclerView
+    android:id="@+id/recyclerViewAttendance"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"/>
+
+</LinearLayout>
